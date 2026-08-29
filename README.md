@@ -1,1 +1,1 @@
-# Data-Cleaning-and-Handling-outliers
+Data cleaning and outlier handling utilities for tabular datasets. Includes functions for handling missing values, detecting and removing outliers using statistical methods (e.g. IQR, percentile-based filtering, group-wise thresholds), and preparing raw data for analysis or modeling.
